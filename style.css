@@ -1,0 +1,775 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #202039;
+}
+
+/* Navigation */
+.navbar {
+    width: 100%;
+    padding: 18px 7%;
+    background: #15152d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar h2, .footer h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.navbar h2 span, .footer h2 span {
+    color: #b7a5ff;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #b7a5ff;
+}
+
+/* Home */
+.hero {
+    background: linear-gradient(120deg, #111126, #29234b);
+    color: white;
+    padding: 90px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    width: 55%;
+}
+
+.small-heading {
+    color: #b7a5ff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.purple {
+    color: #7556e7;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span, .section-heading h2 span, .faq-intro h2 span {
+    color: #9478ff;
+}
+
+.intro {
+    color: #c5c1d4;
+    line-height: 1.8;
+    max-width: 530px;
+    margin-bottom: 25px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #7958e8;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.main-button:hover {
+    background: #6243d1;
+}
+
+.hero-numbers {
+    display: flex;
+    gap: 35px;
+    margin-top: 45px;
+}
+
+.hero-numbers div {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-numbers b {
+    font-size: 24px;
+}
+
+.hero-numbers small {
+    color: #aaa6bd;
+    margin-top: 5px;
+}
+
+.hero-image {
+    width: 40%;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    padding: 18px;
+    background: #17172ddd;
+    border-radius: 10px;
+}
+
+.image-caption small {
+    color: #b7a5ff;
+    letter-spacing: 2px;
+}
+
+.image-caption h2 {
+    margin: 8px 0;
+}
+
+/* Common section headings */
+.events-section, .faq-section {
+    padding: 80px 7%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 30px;
+}
+
+.section-heading h2, .faq-intro h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.section-heading p, .faq-intro > p:last-child {
+    color: #77768b;
+}
+
+.event-number {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.event-number b {
+    color: #7658e8;
+    font-size: 28px;
+}
+
+/* Search and category buttons */
+.filter-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px;
+    background: #faf9fd;
+    border: 1px solid #eceaf3;
+    border-radius: 10px;
+    margin-bottom: 28px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    border: 0;
+    padding: 11px 14px;
+    border-radius: 6px;
+    background: transparent;
+    color: #6f6d80;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filter-btn:hover {
+    background: #efebff;
+}
+
+.filter-btn.active {
+    background: #7658e8;
+    color: white;
+}
+
+.filter-area input {
+    padding: 11px;
+    border: 1px solid #e7e4ef;
+    border-radius: 6px;
+    outline: none;
+}
+
+/* Event cards */
+.event-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.event-item {
+    width: calc((100% - 44px) / 3);
+}
+
+.event-card {
+    height: 100%;
+    border: 1px solid #eceaf2;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #28204a18;
+}
+
+.event-image {
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.event-card:hover .event-image img {
+    transform: scale(1.06);
+}
+
+.event-image span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: white;
+    color: #694bd8;
+    padding: 7px 10px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.event-content {
+    padding: 17px;
+}
+
+.event-date {
+    color: #89879b;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.event-date span {
+    float: right;
+}
+
+.event-content h3 {
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.event-content > p {
+    color: #77768a;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.details {
+    display: none;
+    background: #f7f5ff;
+    padding: 12px;
+    border-radius: 7px;
+    margin: 12px 0;
+}
+
+.details b {
+    color: #6548d4;
+    font-size: 12px;
+}
+
+.details p {
+    color: #747186;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 5px 0 10px;
+}
+
+.event-bottom {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    border-top: 1px solid #eee;
+    padding-top: 13px;
+}
+
+.event-bottom > b {
+    color: #674bd4;
+    margin-right: auto;
+    font-size: 14px;
+}
+
+.details-btn, .book-btn {
+    padding: 9px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.details-btn {
+    background: white;
+    border: 1px solid #ded9ef;
+    color: #674bd4;
+}
+
+.book-btn {
+    background: #17172d;
+    color: white;
+    border: 1px solid #17172d;
+}
+
+.book-btn:hover {
+    background: #7658e8;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    background: #faf9fd;
+    padding: 40px;
+    margin-top: 20px;
+}
+
+.no-results p {
+    color: #77768b;
+    margin: 10px 0;
+}
+
+.no-results button {
+    background: #7658e8;
+    color: white;
+    border: 0;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Booking */
+.booking-section {
+    background: linear-gradient(120deg, #121226, #252044);
+    color: white;
+    padding: 80px 7%;
+}
+
+.booking-section .section-heading p {
+    color: #bbb7ca;
+}
+
+.booking-layout {
+    display: flex;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.booking-card, .summary-card {
+    background: white;
+    color: #202039;
+    padding: 28px;
+    border-radius: 12px;
+}
+
+.booking-card {
+    width: 60%;
+}
+
+.summary-card {
+    width: 40%;
+    background: #f9f8fd;
+}
+
+.step-label, .selected-event small {
+    color: #7658e8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.booking-card h3 {
+    margin: 10px 0 20px;
+}
+
+.booking-card label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+.booking-card input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5e2ed;
+    border-radius: 6px;
+}
+
+.selected-event {
+    background: #f7f5ff;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.selected-event h4 {
+    margin: 7px 0;
+}
+
+.selected-event p {
+    font-size: 12px;
+    color: #77768b;
+}
+
+.quantity-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.quantity-row small {
+    display: block;
+    color: #858397;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quantity button {
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 6px;
+    background: #eeeaff;
+    color: #684bd8;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.promo-row {
+    display: flex;
+    gap: 8px;
+}
+
+.promo-row input {
+    width: 75%;
+}
+
+.promo-row button {
+    width: 25%;
+    border: 0;
+    background: #211d42;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.promo-message {
+    min-height: 18px;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.confirm-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 7px;
+    background: #7658e8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirm-btn:hover {
+    background: #6243d1;
+}
+
+.confirmation {
+    display: none;
+    background: #eaf8f0;
+    color: #20734b;
+    padding: 13px;
+    margin-top: 13px;
+    border-radius: 7px;
+}
+
+.confirmation p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.summary-heading {
+    color: #6d56ca;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.summary-event {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 25px 0;
+}
+
+.summary-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    background: #7558e8;
+    color: white;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.summary-event small {
+    color: #8170cb;
+    font-size: 10px;
+}
+
+.summary-event h4 {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.summary-event p {
+    color: #77768b;
+    font-size: 11px;
+}
+
+.summary-card hr {
+    border: 0;
+    border-top: 1px solid #e7e4ef;
+    margin: 15px 0;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 14px 0;
+    color: #77768b;
+    font-size: 13px;
+}
+
+.summary-row b {
+    color: #28263e;
+}
+
+.discount b {
+    color: #29946b;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-row strong {
+    color: #6b4cdd;
+    font-size: 23px;
+}
+
+.summary-note {
+    color: #88869a;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+/* FAQ */
+.faq-section {
+    padding: 80px 7%;
+    display: flex;
+    gap: 50px;
+}
+
+.faq-intro {
+    width: 35%;
+}
+
+.faq-list {
+    width: 65%;
+}
+
+.faq-item {
+    border-bottom: 1px solid #e9e7f0;
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5px;
+    border: 0;
+    background: white;
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-question span {
+    color: #7658e8;
+    font-size: 20px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 25px 17px 5px;
+}
+
+.faq-answer p {
+    color: #77768b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Footer */
+.footer {
+    background: #121226;
+    color: white;
+    padding: 30px 7%;
+    text-align: center;
+}
+
+.footer p {
+    color: #aaa6bd;
+    margin: 10px 0;
+}
+
+.footer small {
+    color: #858198;
+}
+
+.footer a {
+    display: block;
+    color: #c3b5ff;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+/* Simple responsive layout */
+@media screen and (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text, .hero-image {
+        width: 100%;
+    }
+
+    .event-item {
+        width: calc((100% - 22px) / 2);
+    }
+
+    .booking-layout, .faq-section {
+        flex-direction: column;
+    }
+
+    .booking-card, .summary-card, .faq-intro, .faq-list {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero, .events-section, .booking-section, .faq-section {
+        padding: 55px 5%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-numbers {
+        gap: 18px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .event-number {
+        text-align: left;
+    }
+
+    .filter-area {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-area input {
+        width: 100%;
+    }
+
+    .event-item {
+        width: 100%;
+    }
+}

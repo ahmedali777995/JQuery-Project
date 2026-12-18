@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EventEase - Event Booking</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <div class="navbar">
+        <h2>Event<span>Ease</span></h2>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#booking">Booking</a>
+            <a href="#faq">FAQs</a>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <div class="hero" id="home">
+        <div class="hero-text">
+            <p class="small-heading">YOUR EXPERIENCE STARTS HERE</p>
+            <h1>Discover Events.<br><span>Collect Moments.</span></h1>
+            <p class="intro">Find exciting technology workshops, live music concerts and gaming events. Choose your favourite event and book your tickets easily.</p>
+            <a href="#events" class="main-button">Explore Events →</a>
+            <div class="hero-numbers">
+                <div><b>06+</b><small>Events</small></div>
+                <div><b>03</b><small>Categories</small></div>
+                <div><b>01</b><small>Easy Booking Portal</small></div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/concert.svg" alt="Live music event">
+            <div class="image-caption">
+                <small>FEATURED EVENT</small>
+                <h2>Live Music Fest</h2>
+                <p>Feel the rhythm. Live the moment.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Events Section -->
+    <div class="events-section" id="events">
+        <div class="section-heading">
+            <div>
+                <p class="small-heading purple">FIND YOUR NEXT EXPERIENCE</p>
+                <h2>Events Worth <span>Showing Up For.</span></h2>
+                <p>Choose a category or search to find an event.</p>
+            </div>
+            <div class="event-number"><b id="eventCount">6</b><small>Events Available</small></div>
+        </div>
+
+        <div class="filter-area">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="concert">Concerts</button>
+                <button class="filter-btn" data-filter="tech">Tech Workshops</button>
+                <button class="filter-btn" data-filter="gaming">Gaming</button>
+            </div>
+            <input type="text" id="search" placeholder="Search events...">
+        </div>
+
+        <div class="event-list" id="eventList">
+
+            <div class="event-item" data-category="tech" data-search="future tech summit ai innovation workshop">
+                <div class="event-card">
+                    <div class="event-image"><img src="images/tech.svg" alt="Future Tech Summit"><span>TECH</span></div>
+                    <div class="event-content">
+                        <p class="event-date">18 JAN 2027 <span>Karachi</span></p>
+                        <h3>FutureTech Summit 2027</h3>
+                        <p>Discover artificial intelligence, new technology and ideas shaping tomorrow.</p>
+                        <div class="details">
+                            <b>Event Highlights</b>
+                            <p>Keynote talks, AI demonstrations, networking and a live innovation showcase.</p>
+                            <b>Venue and Time</b>
+                            <p>Expo Centre, Karachi • 10:00 AM – 4:00 PM</p>
+                        </div>
+                        <div class="event-bottom">
+                            <b>Rs. 2,500</b>
+                            <button class="details-btn">View Details</button>
+                            <button class="book-btn" data-name="FutureTech Summit 2027" data-price="2500">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-item" data-category="concert" data-search="live music fest concert band">
+                <div class="event-card">
+                    <div class="event-image"><img src="images/concert.svg" alt="Live Music Fest"><span>CONCERT</span></div>
+                    <div class="event-content">
+                        <p class="event-date">24 JAN 2027 <span>Karachi</span></p>
+                        <h3>Live Music Fest</h3>
+                        <p>Enjoy an exciting evening full of music, lights and live performances.</p>
+                        <div class="details">
+                            <b>Event Highlights</b>
+                            <p>Live bands, guest performers, food stalls and an open-air music stage.</p>
+                            <b>Venue and Time</b>
+                            <p>Beach View Park, Karachi • 6:00 PM – 11:00 PM</p>
+                        </div>
+                        <div class="event-bottom">
+                            <b>Rs. 1,800</b>
+                            <button class="details-btn">View Details</button>
+                            <button class="book-btn" data-name="Live Music Fest" data-price="1800">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-item" data-category="gaming" data-search="gaming arena esports tournament">
+                <div class="event-card">
+                    <div class="event-image"><img src="images/gaming.svg" alt="Gaming Arena"><span>GAMING</span></div>
+                    <div class="event-content">
+                        <p class="event-date">31 JAN 2027 <span>Karachi</span></p>
+                        <h3>Next Level Gaming Arena</h3>
+                        <p>Meet other players and enjoy friendly competitive gaming challenges.</p>
+                        <div class="details">
+                            <b>Event Highlights</b>
+                            <p>Esports matches, gaming zones, friendly competitions and prizes.</p>
+                            <b>Venue and Time</b>
+                            <p>Arts Council Hall, Karachi • 12:00 PM – 8:00 PM</p>
+                        </div>
+                        <div class="event-bottom">
+                            <b>Rs. 1,200</b>
+                            <button class="details-btn">View Details</button>
+                            <button class="book-btn" data-name="Next Level Gaming Arena" data-price="1200">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-item" data-category="tech" data-search="creative design lab ui design workshop">
+                <div class="event-card">
+                    <div class="event-image"><img src="images/design.svg" alt="Creative Design Lab"><span>TECH</span></div>
+                    <div class="event-content">
+                        <p class="event-date">07 FEB 2027 <span>Karachi</span></p>
+                        <h3>Creative Design Lab</h3>
+                        <p>Learn useful digital design skills and turn your ideas into designs.</p>
+                        <div class="details">
+                            <b>Event Highlights</b>
+                            <p>Hands-on activities, design thinking, UI basics and expert feedback.</p>
+                            <b>Venue and Time</b>
+                            <p>Learning Hub, Gulshan-e-Iqbal • 11:00 AM – 3:00 PM</p>
+                        </div>
+                        <div class="event-bottom">
+                            <b>Rs. 2,000</b>
+                            <button class="details-btn">View Details</button>
+                            <button class="book-btn" data-name="Creative Design Lab" data-price="2000">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-item" data-category="tech" data-search="startup connect meetup networking business">
+                <div class="event-card">
+                    <div class="event-image"><img src="images/startup.svg" alt="Startup Meetup"><span>TECH</span></div>
+                    <div class="event-content">
+                        <p class="event-date">14 FEB 2027 <span>Karachi</span></p>
+                        <h3>Startup Connect Meetup</h3>
+                        <p>Share ideas and learn from people building new businesses.</p>
+                        <div class="details">
+                            <b>Event Highlights</b>
+                            <p>Founder stories, networking, idea pitches and a question session.</p>
+                            <b>Venue and Time</b>
+                            <p>NIC Karachi • 2:00 PM – 6:00 PM</p>
+                        </div>
+                        <div class="event-bottom">
+                            <b>Rs. 1,500</b>
+                            <button class="details-btn">View Details</button>
+                            <button class="book-btn" data-name="Startup Connect Meetup" data-price="1500">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-item" data-category="concert" data-search="acoustic evening night music">
+                <div class="event-card">
+                    <div class="event-image"><img src="images/acoustic.svg" alt="Acoustic Evening"><span>CONCERT</span></div>
+                    <div class="event-content">
+                        <p class="event-date">21 FEB 2027 <span>Karachi</span></p>
+                        <h3>Acoustic Evening</h3>
+                        <p>Enjoy beautiful melodies in a relaxed live music atmosphere.</p>
+                        <div class="details">
+                            <b>Event Highlights</b>
+                            <p>Acoustic performances, local artists, comfortable seating and refreshments.</p>
+                            <b>Venue and Time</b>
+                            <p>Port Grand, Karachi • 7:00 PM – 10:00 PM</p>
+                        </div>
+                        <div class="event-bottom">
+                            <b>Rs. 1,000</b>
+                            <button class="details-btn">View Details</button>
+                            <button class="book-btn" data-name="Acoustic Evening" data-price="1000">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="no-results" id="noResults">
+            <h3>No events found</h3>
+            <p>Try another word or clear the filters.</p>
+            <button id="clearSearch">Clear Filters</button>
+        </div>
+    </div>
+
+    <!-- Booking Section -->
+    <div class="booking-section" id="booking">
+        <div class="section-heading">
+            <div>
+                <p class="small-heading">YOUR PLANS, ALL IN ONE PLACE</p>
+                <h2>Make It <span>Official.</span></h2>
+                <p>Select an event and see your ticket total update instantly.</p>
+            </div>
+        </div>
+
+        <div class="booking-layout">
+            <div class="booking-card">
+                <p class="step-label">STEP 01 • BOOKING DETAILS</p>
+                <h3>Your Booking Information</h3>
+
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" placeholder="Enter your name">
+
+                <label for="customerEmail">Email Address</label>
+                <input type="text" id="customerEmail" placeholder="you@example.com">
+
+                <div class="selected-event">
+                    <small>SELECTED EVENT</small>
+                    <h4 id="selectedEvent">No event selected</h4>
+                    <p id="selectedHint">Click Book Now on an event card.</p>
+                </div>
+
+                <div class="quantity-row">
+                    <div><b>Ticket Quantity</b><small>Minimum one ticket</small></div>
+                    <div class="quantity">
+                        <button id="minus">−</button>
+                        <b id="quantity">1</b>
+                        <button id="plus">+</button>
+                    </div>
+                </div>
+
+                <label for="promoCode">Promo Code</label>
+                <div class="promo-row">
+                    <input type="text" id="promoCode" placeholder="Try APTECH20">
+                    <button id="applyPromo">Apply</button>
+                </div>
+                <p id="promoMessage" class="promo-message"></p>
+
+                <button id="confirmBooking" class="confirm-btn">Confirm Booking →</button>
+                <div id="confirmation" class="confirmation">
+                    <b>✓ Booking Request Confirmed!</b>
+                    <p id="confirmationText"></p>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <p class="summary-heading">BOOKING SUMMARY</p>
+                <div class="summary-event">
+                    <div class="summary-logo">E</div>
+                    <div><small>YOUR EXPERIENCE</small><h4 id="summaryEvent">Select an event</h4><p id="summaryPrice">Rs. 0 per ticket</p></div>
+                </div>
+                <hr>
+                <div class="summary-row"><span>Ticket Price</span><b id="unitPrice">Rs. 0</b></div>
+                <div class="summary-row"><span>Quantity</span><b id="summaryQty">1</b></div>
+                <div class="summary-row"><span>Subtotal</span><b id="subtotal">Rs. 0</b></div>
+                <div class="summary-row discount"><span>Discount</span><b id="discount">− Rs. 0</b></div>
+                <hr>
+                <div class="total-row"><b>Total Payable</b><strong id="total">Rs. 0</strong></div>
+                <p class="summary-note">Your total is calculated automatically.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="faq-section" id="faq">
+        <div class="faq-intro">
+            <p class="small-heading purple">NEED A LITTLE HELP?</p>
+            <h2>Frequently Asked <span>Questions.</span></h2>
+            <p>Find quick answers about discovering events and making a booking.</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question">How do I book an event? <span>+</span></button>
+                <div class="faq-answer"><p>Choose an event and click Book Now. Enter your name and email, select the number of tickets and press Confirm Booking.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Can I change the ticket quantity? <span>+</span></button>
+                <div class="faq-answer"><p>Yes. Use the plus and minus buttons in the booking section. The minimum quantity is one ticket and the total updates automatically.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">How can I use the promo code? <span>+</span></button>
+                <div class="faq-answer"><p>Enter APTECH20 in the promo code box and click Apply. A valid code gives a 20% discount on the subtotal.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">What if no event matches my search? <span>+</span></button>
+                <div class="faq-answer"><p>The page displays “No events found”. Clear the filters or try another keyword to view the events again.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Why are my name and email required? <span>+</span></button>
+                <div class="faq-answer"><p>Your name and a valid email address are required before the booking confirmation message can appear.</p></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h2>Event<span>Ease</span></h2>
+        <p>Discover more. Experience together.</p>
+        <small>© 2026 EventEase • Aptech Lab Assignment</small>
+        <a href="#home">Back to Top ↑</a>
+    </div>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
